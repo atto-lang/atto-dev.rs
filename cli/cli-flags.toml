@@ -1,0 +1,20 @@
+[parse]
+allow_unknown = false
+positionals_env = "ATTO_DEV_POSITIONALS"
+unknown_options_env = "ATTO_DEV_UNKNOWN"
+errors_env = "ATTO_DEV_ERRORS"
+
+[env]
+load = false
+
+[flags.before]
+env = "ATTO_DEV_BEFORE"
+aliases = ["before"]
+type = "string"
+help = "before input"
+
+[flags.after]
+env = "ATTO_DEV_AFTER"
+aliases = ["after"]
+type = "string"
+help = "after input"
